@@ -4,6 +4,8 @@ CLI and MCP stdio bridge for the [awesome-mcp.tools](https://awesome-mcp.tools) 
 
 [![npm](https://img.shields.io/npm/v/awesome-mcp.svg)](https://www.npmjs.com/package/awesome-mcp)
 [![license](https://img.shields.io/npm/l/awesome-mcp.svg)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-adw0rd-awesome-mcp-tools-mcp-5ba5cb49/badge.svg)](https://www.tensorblock.co/mcp/servers/github-adw0rd-awesome-mcp-tools-mcp-5ba5cb49)
+
 
 ```bash
 # Install
